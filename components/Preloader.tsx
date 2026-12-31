@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/publicPath";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import gsap from "gsap";
@@ -14,11 +15,11 @@ type PreloaderSlide =
 // Per-word min(vw, dvh) keeps Impact display text massive while auto-fitting both width and height
 const SLIDES: PreloaderSlide[] = [
   { type: "text", text: "JAYESH", fontSize: "min(22vw, 80dvh)" },
-  { type: "image", src: "/images/img4.webp", alt: "Wanderer frame" },
+  { type: "image", src: publicPath("/images/img4.webp"), alt: "Wanderer frame" },
   { type: "text", text: "WEB", fontSize: "min(27vw, 80dvh)" },
-  { type: "image", src: "/images/img2.webp", alt: "Thinker frame" },
+  { type: "image", src: publicPath("/images/img2.webp"), alt: "Thinker frame" },
   { type: "text", text: "DEVELOPER", fontSize: "min(22vw, 80dvh)" },
-  { type: "image", src: "/images/img1.webp", alt: "Alone frame" },
+  { type: "image", src: publicPath("/images/img1.webp"), alt: "Alone frame" },
 ];
 
 // Two full cycles (12 cuts) accelerating while the top & bottom curtains close
@@ -537,8 +538,8 @@ export default function Preloader({ onComplete }: PreloaderProps) {
             aria-hidden="true"
             className="block h-9 aspect-[122.13/43.45] bg-cinnabar md:h-10"
             style={{
-              WebkitMaskImage: 'url("/logo/logo.svg")',
-              maskImage: 'url("/logo/logo.svg")',
+              WebkitMaskImage: `url("${publicPath("/logo/logo.svg")}")`,
+              maskImage: `url("${publicPath("/logo/logo.svg")}")`,
               WebkitMaskRepeat: "no-repeat",
               maskRepeat: "no-repeat",
               WebkitMaskSize: "contain",

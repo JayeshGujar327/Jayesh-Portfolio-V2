@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/publicPath";
 import { useEffect, useId, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -563,8 +564,8 @@ export default function ProjectDetailView({
             aria-hidden="true"
             className="block h-8 aspect-[122.13/43.45] bg-cinnabar drop-shadow-[0_1px_6px_rgba(28,27,26,0.35)] will-change-transform sm:h-9"
             style={{
-              WebkitMaskImage: 'url("/logo/logo.svg")',
-              maskImage: 'url("/logo/logo.svg")',
+              WebkitMaskImage: `url("${publicPath("/logo/logo.svg")}")`,
+              maskImage: `url("${publicPath("/logo/logo.svg")}")`,
               WebkitMaskRepeat: "no-repeat",
               maskRepeat: "no-repeat",
               WebkitMaskSize: "contain",

@@ -1,3 +1,4 @@
+import { publicPath } from "@/lib/publicPath";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
@@ -29,13 +30,13 @@ export async function generateMetadata({
     title: project.name,
     description,
     alternates: {
-      canonical: `/projects/${project.id}`,
+      canonical: publicPath(`/projects/${project.id}/`),
     },
     openGraph: {
       type: "article",
       title: `${project.name} — Jayesh Gujar`,
       description,
-      url: `/projects/${project.id}`,
+      url: publicPath(`/projects/${project.id}/`),
       images: [
         {
           url: project.img,

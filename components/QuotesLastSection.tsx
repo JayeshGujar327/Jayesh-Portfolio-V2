@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/publicPath";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -87,7 +88,7 @@ const WORD_DROP_SEQUENCES: DropFrame[][] = [
 const OVERLAY_WORDS: OverlayWord[] = [
   {
     id: "failure",
-    src: "/logo/failure.svg",
+    src: publicPath("/logo/failure.svg"),
     alt: "Failure",
     aspectClass: "aspect-[178.88/43.61]",
     positionClass:
@@ -96,7 +97,7 @@ const OVERLAY_WORDS: OverlayWord[] = [
   },
   {
     id: "gallery",
-    src: "/logo/gallery.svg",
+    src: publicPath("/logo/gallery.svg"),
     alt: "Gallery",
     aspectClass: "aspect-[187.35/54.20]",
     positionClass:
@@ -105,7 +106,7 @@ const OVERLAY_WORDS: OverlayWord[] = [
   },
   {
     id: "museum",
-    src: "/logo/museum.svg",
+    src: publicPath("/logo/museum.svg"),
     alt: "Museum",
     aspectClass: "aspect-[223.05/34.89]",
     positionClass:
@@ -114,7 +115,7 @@ const OVERLAY_WORDS: OverlayWord[] = [
   },
   {
     id: "trying",
-    src: "/logo/trying.svg",
+    src: publicPath("/logo/trying.svg"),
     alt: "Trying?",
     aspectClass: "aspect-[191.67/52.52]",
     positionClass:
@@ -362,7 +363,7 @@ export default function QuotesLastSection() {
               ref={(el) => {
                 bgRowRefs.current[idx] = el;
               }}
-              style={getMaskStyle("/logo/quotes_last.svg")}
+              style={getMaskStyle(publicPath("/logo/quotes_last.svg"))}
               className="aspect-[810.35/75.6035] w-full shrink-0 bg-ink will-change-transform not-first:-mt-[1.1%]"
             />
           ))}

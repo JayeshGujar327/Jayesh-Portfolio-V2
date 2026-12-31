@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/publicPath";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import gsap from "gsap";
@@ -572,7 +573,7 @@ export default function Hero({ startAnimation }: HeroProps) {
         >
           <div className="relative h-[52dvh] w-[min(78vw,460px)] md:h-[min(86dvh,800px)] md:w-[min(42vw,500px)]">
             <Image
-              src="/images/hero.webp"
+              src={publicPath("/images/hero.webp")}
               alt="Jayesh Gujar illustration"
               fill
               preload

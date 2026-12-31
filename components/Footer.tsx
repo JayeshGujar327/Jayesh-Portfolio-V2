@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/publicPath";
 import { useState } from "react";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
 import { smoothScrollWithSound } from "@/lib/scroll-to";
@@ -72,7 +73,7 @@ const DIRECTORY_RIGHT: DirectoryLink[] = [
   {
     label: "CV",
     index: "05",
-    href: "/Jayesh-Gujar-Resume.pdf",
+    href: publicPath("/Jayesh-Gujar-Resume.pdf"),
     external: true,
   },
 ];
@@ -300,8 +301,8 @@ export default function Footer({ isSubPage = false }: { isSubPage?: boolean }) {
             role="img"
             aria-label="Jayesh Gujar"
             style={{
-              WebkitMaskImage: 'url("/logo/logo.svg")',
-              maskImage: 'url("/logo/logo.svg")',
+              WebkitMaskImage: `url("${publicPath("/logo/logo.svg")}")`,
+              maskImage: `url("${publicPath("/logo/logo.svg")}")`,
               WebkitMaskRepeat: "no-repeat",
               maskRepeat: "no-repeat",
               WebkitMaskSize: "contain",

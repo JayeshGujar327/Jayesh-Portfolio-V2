@@ -1,3 +1,4 @@
+import { publicPath } from "@/lib/publicPath";
 import entries from "./projects.json";
 
 export type ProjectItem = (typeof entries)[number] & {
@@ -6,7 +7,9 @@ export type ProjectItem = (typeof entries)[number] & {
   details: {headlineTail?: string};
 };
 
-const projectsData: ProjectItem[] = entries;
+const projectsData: ProjectItem[] = entries.map(entry => ({
+  ...entry, img: publicPath(entry.img),
+}));
 export function getProjectById(id: string) {
   return projectsData.find(project => project.id === id);
 }

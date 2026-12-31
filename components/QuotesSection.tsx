@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/publicPath";
 import { useRef } from "react";
 import Image from "next/image";
 import gsap from "gsap";
@@ -36,7 +37,7 @@ interface StickerConfig {
 const STICKERS: StickerConfig[] = [
   {
     id: "cloud-left",
-    src: "/stickers/cloud2.webp",
+    src: publicPath("/stickers/cloud2.webp"),
     alt: "Vintage engraved cloud cutout",
     width: 1336,
     height: 736,
@@ -53,7 +54,7 @@ const STICKERS: StickerConfig[] = [
   },
   {
     id: "cloud-right",
-    src: "/stickers/cloud1.webp",
+    src: publicPath("/stickers/cloud1.webp"),
     alt: "Painted blue sky cloud sticker",
     width: 1376,
     height: 732,
@@ -70,7 +71,7 @@ const STICKERS: StickerConfig[] = [
   },
   {
     id: "flowers-left",
-    src: "/stickers/flowers2.webp",
+    src: publicPath("/stickers/flowers2.webp"),
     alt: "Wildflower ridge collage",
     width: 1303,
     height: 768,
@@ -87,7 +88,7 @@ const STICKERS: StickerConfig[] = [
   },
   {
     id: "arrows",
-    src: "/stickers/arrows.webp",
+    src: publicPath("/stickers/arrows.webp"),
     alt: "Hand-drawn tape arrows pointing toward the quote",
     width: 831,
     height: 1175,
@@ -104,7 +105,7 @@ const STICKERS: StickerConfig[] = [
   },
   {
     id: "exclamation",
-    src: "/stickers/!.webp",
+    src: publicPath("/stickers/!.webp"),
     alt: "Halftone comic exclamation sticker",
     width: 896,
     height: 1120,
@@ -121,7 +122,7 @@ const STICKERS: StickerConfig[] = [
   },
   {
     id: "star",
-    src: "/stickers/star.webp",
+    src: publicPath("/stickers/star.webp"),
     alt: "Collage paper star sticker",
     width: 1024,
     height: 1024,
@@ -359,8 +360,8 @@ export default function QuotesSection() {
           aria-label="Featured handwritten quote"
           style={{
             opacity: 0,
-            WebkitMaskImage: 'url("/logo/quotes.svg")',
-            maskImage: 'url("/logo/quotes.svg")',
+            WebkitMaskImage: `url("${publicPath("/logo/quotes.svg")}")`,
+            maskImage: `url("${publicPath("/logo/quotes.svg")}")`,
             WebkitMaskRepeat: "no-repeat",
             maskRepeat: "no-repeat",
             WebkitMaskSize: "contain",
@@ -377,8 +378,8 @@ export default function QuotesSection() {
           aria-label="Quote author"
           style={{
             opacity: 0,
-            WebkitMaskImage: 'url("/logo/author.svg")',
-            maskImage: 'url("/logo/author.svg")',
+            WebkitMaskImage: `url("${publicPath("/logo/author.svg")}")`,
+            maskImage: `url("${publicPath("/logo/author.svg")}")`,
             WebkitMaskRepeat: "no-repeat",
             maskRepeat: "no-repeat",
             WebkitMaskSize: "contain",

@@ -1,3 +1,4 @@
+import { publicPath } from "@/lib/publicPath";
 import AnimatedName from "@/components/AnimatedName";
 import Footer from "@/components/Footer";
 import HomeShell from "@/components/HomeShell";
@@ -21,7 +22,7 @@ export default function HomePage() {
           <p>Java Full Stack Development · Infosys Springboard<br/>MERN Stack Web Development · Apna College<br/>Industrial Training Program · Anudip Foundation<br/>Intercollege Hackathon Semifinalist</p></div>
         </div>
         <div className="mt-10 flex flex-wrap gap-6 font-social text-sm uppercase underline underline-offset-4">
-          <a href="/Jayesh-Gujar-Resume.pdf" target="_blank" rel="noopener">View résumé ↗</a>
+          <a href={publicPath("/Jayesh-Gujar-Resume.pdf")} target="_blank" rel="noopener">View résumé ↗</a>
           <a href="mailto:gujarj327@gmail.com">gujarj327@gmail.com</a>
         </div>
       </section>

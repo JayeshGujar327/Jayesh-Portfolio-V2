@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/publicPath";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import HamburgerMenu from "@/components/HamburgerMenu";
@@ -322,8 +323,8 @@ export default function Navbar() {
             aria-hidden="true"
             className="block h-9 aspect-[122.13/43.45] bg-cinnabar transition-opacity duration-200 group-hover:opacity-85 md:h-10"
             style={{
-              WebkitMaskImage: 'url("/logo/logo.svg")',
-              maskImage: 'url("/logo/logo.svg")',
+              WebkitMaskImage: `url("${publicPath("/logo/logo.svg")}")`,
+              maskImage: `url("${publicPath("/logo/logo.svg")}")`,
               WebkitMaskRepeat: "no-repeat",
               maskRepeat: "no-repeat",
               WebkitMaskSize: "contain",
