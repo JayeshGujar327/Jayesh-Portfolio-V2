@@ -1,0 +1,340 @@
+[
+  {
+    "id": "smartprep-ai",
+    "name": "SPPU SmartPrep AI",
+    "type": "Exam preparation platform",
+    "tech": [
+      "Java 21",
+      "Spring Boot",
+      "React",
+      "TypeScript",
+      "MongoDB Atlas",
+      "Docker"
+    ],
+    "live": "https://smartprepai327.netlify.app/",
+    "frontEndCode": "https://github.com/JayeshGujar327/smartprep-ai",
+    "img": "/projects/smartprep-ai/cover.webp",
+    "projectType": "Full-stack developer",
+    "details": {
+      "headlineLead": "Study by ",
+      "headlineAccent": "topic",
+      "role": "Full-stack developer",
+      "status": "Demo available",
+      "overview": [
+        "Which topics keep coming up in past exams? SmartPrep AI groups previous SPPU questions by unit so students can decide what to revise first.",
+        "I migrated the API from Node.js and Express to Spring Boot. Keeping the request and response formats stable let me reuse the React frontend."
+      ],
+      "ideaNote": "I checked what happens to a signed-in user after the API restarts or a session is revoked.",
+      "ideaBullets": [
+        "Identify recurring topics across papers",
+        "Persist user data in MongoDB Atlas",
+        "Deploy the frontend on Netlify and the API on Render"
+      ],
+      "stackGroups": [
+        {
+          "category": "Development",
+          "items": [
+            "Java 21",
+            "Spring Boot",
+            "React",
+            "TypeScript",
+            "MongoDB Atlas",
+            "Docker"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "value": "21",
+          "label": "Java version",
+          "note": "Spring Boot backend"
+        },
+        {
+          "value": "2",
+          "label": "Deployments",
+          "note": "React client and Dockerized API"
+        }
+      ]
+    }
+  },
+  {
+    "id": "smartcare",
+    "name": "SmartCare",
+    "type": "Vaccination and medicine reminders",
+    "tech": [
+      "React",
+      "QR codes",
+      "Google Maps"
+    ],
+    "live": "https://smartcare327.netlify.app/",
+    "frontEndCode": "",
+    "img": "/projects/smartcare/cover.webp",
+    "projectType": "Frontend developer",
+    "details": {
+      "headlineLead": "Care on ",
+      "headlineAccent": "schedule",
+      "role": "Frontend developer",
+      "status": "Demo available",
+      "overview": [
+        "SmartCare brings vaccination records and medicine reminders together. A QR code opens the vaccination card, and a map search helps users find nearby centres."
+      ],
+      "ideaNote": "The card gives users a quick way to retrieve vaccination information.",
+      "ideaBullets": [
+        "Track vaccination status",
+        "Open a card by QR code",
+        "Find vaccination centres"
+      ],
+      "stackGroups": [
+        {
+          "category": "Core & UI",
+          "items": [
+            "React",
+            "QR codes",
+            "Google Maps"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "value": "4",
+          "label": "Vaccination states",
+          "note": "Tracked in the React interface"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eighteen",
+    "name": "EIGHTEEN",
+    "type": "Interactive cricket statistics",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "live": "https://jayeshgujar327.github.io/EIGHTEEN-the-era-of-kohli/",
+    "frontEndCode": "https://github.com/JayeshGujar327/EIGHTEEN-the-era-of-kohli",
+    "img": "/projects/eighteen/cover.webp",
+    "projectType": "Frontend developer",
+    "details": {
+      "headlineLead": "The era of ",
+      "headlineAccent": "Kohli",
+      "role": "Frontend developer",
+      "status": "Demo available",
+      "overview": [
+        "I built a scroll-driven showcase of Virat Kohli’s cricket career. The page pairs career statistics with CSS animations and JavaScript scroll effects."
+      ],
+      "ideaNote": "The focus is making statistics part of the reading experience.",
+      "ideaBullets": [
+        "Explore career numbers",
+        "Follow scroll transitions",
+        "View the site on GitHub Pages"
+      ],
+      "stackGroups": [
+        {
+          "category": "Core & UI",
+          "items": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ]
+        }
+      ],
+      "metrics": []
+    }
+  },
+  {
+    "id": "gullyverse",
+    "name": "GullyVerse",
+    "type": "Indian hip-hop showcase",
+    "tech": [
+      "Web design",
+      "GitHub Pages"
+    ],
+    "live": "https://jayeshgujar327.github.io/gullyverse/",
+    "frontEndCode": "https://github.com/JayeshGujar327/gullyverse",
+    "img": "/projects/gullyverse/cover.webp",
+    "projectType": "Frontend developer",
+    "details": {
+      "headlineLead": "Indian ",
+      "headlineAccent": "hip-hop",
+      "role": "Frontend developer",
+      "status": "Demo available",
+      "overview": [
+        "GullyVerse is my web showcase for Indian hip-hop. I wanted the page to feel like an introduction to the scene for someone discovering it for the first time."
+      ],
+      "ideaNote": "The project explores the relationship between music and visual identity.",
+      "ideaBullets": [
+        "Indian hip-hop theme",
+        "Web presentation",
+        "GitHub Pages deployment"
+      ],
+      "stackGroups": [
+        {
+          "category": "Core & UI",
+          "items": [
+            "Web design",
+            "GitHub Pages"
+          ]
+        }
+      ],
+      "metrics": []
+    }
+  },
+  {
+    "id": "nexora",
+    "name": "Nexora",
+    "type": "Web design project",
+    "tech": [
+      "Web design",
+      "Netlify"
+    ],
+    "live": "https://nexora327.netlify.app/",
+    "frontEndCode": "",
+    "img": "/projects/nexora/cover.webp",
+    "projectType": "Frontend developer",
+    "details": {
+      "headlineLead": "Digital ",
+      "headlineAccent": "design",
+      "role": "Frontend developer",
+      "status": "Demo available",
+      "overview": [
+        "Nexora is a frontend design study. I used it to explore how spacing, type and page composition guide the eye through a website."
+      ],
+      "ideaNote": "The live demo shows the design in the browser.",
+      "ideaBullets": [
+        "Page layout",
+        "Visual hierarchy",
+        "Netlify deployment"
+      ],
+      "stackGroups": [
+        {
+          "category": "Core & UI",
+          "items": [
+            "Web design",
+            "Netlify"
+          ]
+        }
+      ],
+      "metrics": []
+    }
+  },
+  {
+    "id": "j-cinevault",
+    "name": "J CineVault",
+    "type": "Movie and entertainment site",
+    "tech": [
+      "Web design",
+      "Netlify"
+    ],
+    "live": "https://jcinevault.netlify.app/",
+    "frontEndCode": "",
+    "img": "/projects/j-cinevault/cover.webp",
+    "projectType": "Frontend developer",
+    "details": {
+      "headlineLead": "Movie ",
+      "headlineAccent": "night",
+      "role": "Frontend developer",
+      "status": "Demo available",
+      "overview": [
+        "J CineVault is my movie-themed entertainment website. The project gave me a chance to work on a media-focused web experience."
+      ],
+      "ideaNote": "The design centres on presenting movie content.",
+      "ideaBullets": [
+        "Cinema theme",
+        "Frontend layout",
+        "Netlify deployment"
+      ],
+      "stackGroups": [
+        {
+          "category": "Core & UI",
+          "items": [
+            "Web design",
+            "Netlify"
+          ]
+        }
+      ],
+      "metrics": []
+    }
+  },
+  {
+    "id": "webguard-ai",
+    "name": "WebGuard AI",
+    "type": "Scraper reliability dashboard",
+    "tech": [
+      "Data drift detection",
+      "AI diagnostics"
+    ],
+    "live": "",
+    "frontEndCode": "",
+    "img": "/projects/webguard-ai/cover.webp",
+    "projectType": "Developer",
+    "details": {
+      "headlineLead": "Spot the ",
+      "headlineAccent": "drift",
+      "role": "Developer",
+      "status": "Hackathon project",
+      "overview": [
+        "A scraper can keep running even after a website changes the structure of its data. My hackathon project explores how to flag that change and help a developer investigate."
+      ],
+      "ideaNote": "The dashboard pairs signals of unexpected data changes with possible explanations.",
+      "ideaBullets": [
+        "Monitor scraper reliability",
+        "Identify data drift",
+        "Explore AI-assisted diagnosis"
+      ],
+      "stackGroups": [
+        {
+          "category": "Core & UI",
+          "items": [
+            "Data drift detection",
+            "AI diagnostics"
+          ]
+        }
+      ],
+      "metrics": []
+    }
+  },
+  {
+    "id": "portfolio",
+    "name": "Developer Portfolio",
+    "type": "Personal website",
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Netlify"
+    ],
+    "live": "https://thejayeshport1.netlify.app/",
+    "frontEndCode": "https://github.com/JayeshGujar327/thejayeshportfolio",
+    "img": "/projects/portfolio/cover.webp",
+    "projectType": "Frontend developer",
+    "details": {
+      "headlineLead": "My work ",
+      "headlineAccent": "online",
+      "role": "Frontend developer",
+      "status": "Demo available",
+      "overview": [
+        "I built my earlier portfolio with reusable React components for projects, skills and contact information. The live link opens that version of my work."
+      ],
+      "ideaNote": "I used session storage so returning to the home page in the same browser session skips the introduction.",
+      "ideaBullets": [
+        "Organize project information",
+        "Reuse React components",
+        "Remember the introduction state"
+      ],
+      "stackGroups": [
+        {
+          "category": "Core & UI",
+          "items": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Netlify"
+          ]
+        }
+      ],
+      "metrics": []
+    }
+  }
+]

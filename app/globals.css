@@ -1,0 +1,339 @@
+@import "tailwindcss";
+
+:root {
+  --spring: #f3f3e9;
+  --ink: #1c1b1a;
+  --cinnabar: #e33529;
+  --cherub: #f4ced3;
+  --sail: #afd8fb;
+  --cobalt: #2b52d9;
+  --marigold: #f2a900;
+  --grey: #6b6862;
+  --grey-soft: #a09c92;
+}
+
+@theme inline {
+  --color-spring: var(--spring);
+  --color-ink: var(--ink);
+  --color-cinnabar: var(--cinnabar);
+  --color-cherub: var(--cherub);
+  --color-sail: var(--sail);
+  --color-cobalt: var(--cobalt);
+  --color-marigold: var(--marigold);
+  --color-grey: var(--grey);
+  --color-grey-soft: var(--grey-soft);
+  --font-social: var(--font-social);
+  --font-helvetica: var(--font-helvetica);
+  --font-impact: var(--font-impact);
+  --font-script: var(--font-script);
+  --font-hand: var(--font-hand);
+  --font-note: var(--font-note);
+}
+
+/* Tailwind v4 utility for class-based section cursor colors:
+   e.g. className="cursor-color-cinnabar" or className="cursor-color-[#ff00aa]" */
+@utility cursor-color-* {
+  --cursor-color: --value(--color-*, [color]);
+}
+
+/* Attribute-based section cursor colors:
+   e.g. data-cursor-color="cobalt" */
+[data-cursor-color="spring"] {
+  --cursor-color: var(--spring);
+}
+
+[data-cursor-color="ink"] {
+  --cursor-color: var(--ink);
+}
+
+[data-cursor-color="cinnabar"] {
+  --cursor-color: var(--cinnabar);
+}
+
+[data-cursor-color="cherub"] {
+  --cursor-color: var(--cherub);
+}
+
+[data-cursor-color="sail"] {
+  --cursor-color: var(--sail);
+}
+
+[data-cursor-color="cobalt"] {
+  --cursor-color: var(--cobalt);
+}
+
+[data-cursor-color="marigold"] {
+  --cursor-color: var(--marigold);
+}
+
+[data-cursor-color="grey"] {
+  --cursor-color: var(--grey);
+}
+
+[data-cursor-color="grey-soft"] {
+  --cursor-color: var(--grey-soft);
+}
+
+/* Hide the native OS cursor so only the custom cursor ball is visible */
+@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+
+  *,
+  *::before,
+  *::after {
+    cursor: none !important;
+  }
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: var(--spring);
+  color: var(--ink);
+  font-family: var(--font-helvetica), Arial, Helvetica, sans-serif;
+}
+
+.cursor-ball-color {
+  background-color: var(--active-cursor-color);
+  transition: background-color 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cursor-ring-color {
+  border-color: var(--active-cursor-color);
+  transition: border-color 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cursor-label-no-bg {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  transition: color 450ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+.cursor-label-text-shadow {
+  text-shadow:
+    0 1px 2px rgba(28, 27, 26, 0.68),
+    0 3px 12px rgba(28, 27, 26, 0.52);
+}
+
+.cursor-label-text-shadow-light {
+  text-shadow:
+    0 1px 2px rgba(243, 243, 233, 0.92),
+    0 0 10px rgba(243, 243, 233, 0.8);
+}
+
+@keyframes caret-blink {
+
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-caret-blink {
+  animation: caret-blink 0.48s steps(1) infinite;
+}
+
+/* Projects section pinned wall: CSS sticky (dvh) on touch/compact so it fills full height when browser bars hide, GSAP pin on desktop fine-pointer */
+.projects-wall-pin {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+}
+
+.projects-wall-fade {
+  will-change: opacity;
+}
+
+.projects-cards-wrap {
+  margin-top: 52svh;
+}
+
+.projects-deck-row {
+  display: contents;
+}
+
+.projects-wall-runway {
+  height: 165svh;
+}
+
+/* Project detail top hero band (explicit CSS so HMR & all browsers compute exact height) */
+.detail-hero-band {
+  height: 30vh;
+  height: 30svh;
+}
+
+.detail-hero-offset {
+  padding-top: 30vh;
+  padding-top: 30svh;
+}
+
+@media (min-width: 640px) {
+  .projects-cards-wrap {
+    margin-top: 58svh;
+  }
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .projects-wall-pin {
+    position: relative;
+    height: 100dvh;
+  }
+
+  .projects-wall-fade {
+    will-change: opacity;
+  }
+
+  .projects-cards-wrap {
+    margin-top: 88dvh;
+  }
+
+  .projects-wall-runway {
+    height: 185dvh;
+  }
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .projects-deck-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(4.5rem, 11dvh, 9rem);
+  }
+
+  .projects-deck-row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    padding-block: 1.5rem 2.75rem;
+  }
+
+  .projects-card-slot {
+    position: relative;
+    flex: 0 0 29.5%;
+    z-index: var(--deck-z, 1);
+  }
+
+  .projects-card-slot:not(:first-child) {
+    margin-left: -6%;
+  }
+
+  .projects-card-slot:hover,
+  .projects-card-slot:focus-within {
+    z-index: 50;
+  }
+
+  .projects-card-lift {
+    transform: rotate(var(--deck-rot, 0deg)) translate3d(0, 0, 0) scale(1);
+    transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .projects-card-slot:hover .projects-card-lift,
+  .projects-card-slot:focus-within .projects-card-lift {
+    transform: rotate(0deg) translate3d(0, -16px, 0) scale(1.05);
+  }
+
+  .projects-card-frame {
+    padding: 0.6rem 0.6rem 0.8rem;
+    border: 1px solid rgba(28, 27, 26, 0.14);
+    border-radius: 4px;
+    background-color: var(--spring);
+    box-shadow: 0 12px 28px rgba(28, 27, 26, 0.14);
+    transition: box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .projects-card-slot:hover .projects-card-frame,
+  .projects-card-slot:focus-within .projects-card-frame {
+    border-color: rgba(28, 27, 26, 0.28);
+    box-shadow: 0 22px 44px rgba(28, 27, 26, 0.24);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-wall-pin {
+    position: relative;
+    height: auto;
+    min-height: 68svh;
+  }
+
+  .projects-cards-wrap {
+    margin-top: 0;
+    padding-top: 2rem;
+    padding-bottom: 6rem;
+  }
+
+  .projects-wall-runway {
+    display: none;
+  }
+}
+
+/* Quotes last section: CSS sticky runway on touch/compact with dvh stage so it expands when browser bars hide */
+.quotes-last-runway {
+  height: 360svh;
+}
+
+.quotes-last-stage {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .quotes-last-runway {
+    height: auto;
+  }
+
+  .quotes-last-stage {
+    position: relative;
+    height: 100dvh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quotes-last-runway {
+    height: auto;
+  }
+
+  .quotes-last-stage {
+    position: relative;
+    height: auto;
+    min-height: 70svh;
+  }
+}
+.profile-name {
+  display: flex;
+  gap: .2em;
+  margin: .18em 0 .24em;
+  font-size: min(13vw, 11.5rem);
+  font-weight: 700;
+  letter-spacing: -.065em;
+  line-height: 1.16;
+}
+.profile-name span { display: inline-block; }
+.profile-name > span:last-child { font-style: italic; color: var(--cinnabar); }
+.profile-name > span > span > span {
+  transition: color .2s, transform .4s cubic-bezier(.2,1.6,.4,1);
+}
+.profile-name > span > span:is(:hover,:active) > span {
+  color: var(--cobalt);
+  transform: translateY(-.12em) rotate(-6deg);
+}
+@keyframes arrive-letter {
+  from { opacity: 0; transform: translateY(.4em) rotate(6deg); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .name-arrival > span > span {
+    animation: arrive-letter .58s cubic-bezier(.2,.8,.25,1) backwards;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-name > span > span:is(:hover,:active) > span { transform: none; transition: none; }
+}
